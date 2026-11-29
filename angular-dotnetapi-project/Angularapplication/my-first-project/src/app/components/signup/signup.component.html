@@ -1,0 +1,108 @@
+<div class="outer">
+    <div class="container">
+
+        <div class="row">
+
+            <div class="offset-md-2 col-lg-5 col-md-7 offset-lg-4 offset-md-3">
+
+                <div class="panel border bg-white">
+
+                    <div class="panel-heading">
+
+                        <h3 class="pt-3 font-weight-bold">Sign Up</h3>
+
+                    </div>
+
+                    <div class="panel-body p-3">
+
+                        <form [formGroup]="signupForm">
+
+                            <div class="form-group pt-3">
+
+                               <div class="input-field" [class.error]="signupForm.controls['firstName'].dirty && signupForm.hasError('required','firstName')">
+
+                                    <span class="fa fa-user p-2"></span>
+                                    <input formControlName="firstName" type="text" placeholder="First Name">
+
+                                </div>
+
+                            </div>
+           <small *ngIf="signupForm.controls['firstName'].dirty && signupForm.hasError('required','firstName')" class="text-danger">* first name is required.</small>
+
+                            <div class="form-group pt-3">
+
+                             <div class="input-field" [class.error]="signupForm.controls['lastName'].dirty && signupForm.hasError('required','lastName')">
+
+                                    <span class="fa fa-user p-2"></span>
+                                    <input formControlName="lastName" type="text" placeholder="Last Name">
+
+                                </div>
+
+                            </div>
+             <small *ngIf="signupForm.controls['lastName'].dirty && signupForm.hasError('required','lastName')" class="text-danger">* last name is required.</small>
+                        
+                   <div class="form-group pt-3">
+
+                    <div class="input-field" [class.error]="signupForm.controls['email'].dirty && signupForm.hasError('required','email')">
+
+                                    <span class="fa fa-user p-2"></span>
+                                    <input formControlName="email" type="text" placeholder="Email">
+
+                                </div>
+
+                            </div>
+                <small *ngIf="signupForm.controls['email'].dirty && signupForm.hasError('required','email')" class="text-danger">* email is required.</small>
+                         
+                <div class="form-group pt-3">
+
+                    <div class="input-field" [class.error]="signupForm.controls['username'].dirty && signupForm.hasError('required','username')">
+
+                        <span class="fa fa-user p-2"></span>
+                        <input formControlName="username" type="text" placeholder="UserName">
+
+                    </div>
+
+                </div>
+            <small *ngIf="signupForm.controls['username'].dirty && signupForm.hasError('required','username')" class="text-danger">* UserName is required.</small>
+
+                <div class="form-group pt-3">
+
+                    <div class="input-field" [class.error]="signupForm.controls['password'].dirty && signupForm.hasError('required','password')">
+
+                        <span class="fa fa-lock p-2"></span>
+                        <input formControlName="password" [type]="type" placeholder="Password">
+                        <span (click)="hideShowPass()" class="fa {{eyeIcon}}"></span>
+                    </div>
+
+                </div>
+                <small *ngIf="signupForm.controls['password'].dirty && signupForm.hasError('required','password')" class="text-danger">* Password is required.</small>
+                           
+                <button (click)="onSignup()" type="submit" class="btn btn-primary btn-block mt-4 w-100">Sign Up</button>
+                            <div class="text-center pt-4 textmuted">Already have account? <a id="forget"
+                                    routerLink="/login">Login</a></div>
+
+                        </form>
+
+                    </div>
+
+                    <!-- <div class="mx-3 my-2 py-2 bordert">
+                        <div class="text-center py-3">
+                            <a href="https://facebook.com" class="px-2" target="_blank"><img
+                                    src="https://png.pngtree.com/png-clipart/20190613/original/pngtree-facebook-icon-png-image_3566126.jpg"
+                                    alt=""></a>
+                            <a href="https://google.com" class="px-2" target="_blank"><img
+                                    src="https://pbs.twimg.com/profile_images/1605297940242669568/q8-vPggS_400x400.jpg"
+                                    alt=""></a>
+                            <a href="https://github.com" class="px-2" target="_blank"><img
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/GitHub_Invertocat_Logo.svg/1200px-GitHub_Invertocat_Logo.svg.png"
+                                    alt=""></a>
+                        </div>
+                    </div> -->
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>

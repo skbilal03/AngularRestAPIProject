@@ -1,0 +1,27 @@
+<!-- <p>dashboard works!</p>
+
+
+
+<ul *ngFor="let user of users">
+    <li>{{user.username}}</li>
+</ul> 
+
+<ul *ngFor="let x of users">
+    <li *ngFor="let y of x | keyvalue">
+        {{y.key}}:{{y.value}}
+    </li>
+</ul> -->
+
+<nav class="navbar bg-light">
+<div class="container-fluid">
+
+<a class="navbar-brand">Angular AUTH</a>
+
+<div>
+    <h4>Hello,{{fullName}}</h4>
+</div>
+
+</div>
+</nav>
+
+<button (click)="logout()" type="submit" class="btn btn-danger btn-block mt-4 w-100">Loggout</button>
